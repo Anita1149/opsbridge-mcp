@@ -1,0 +1,22 @@
+{
+  "services": [
+    {
+      "id": "payments",
+      "base_url": "http://127.0.0.1:8081",
+      "health_path": "/healthz",
+      "summary": "Card authorization and settlement API (local demo)."
+    },
+    {
+      "id": "inventory",
+      "base_url": "http://127.0.0.1:8082",
+      "health_path": "/health",
+      "summary": "Stock levels and reservations for the storefront (local demo)."
+    },
+    {
+      "id": "notifications",
+      "base_url": "http://127.0.0.1:8083",
+      "health_path": "/healthz",
+      "summary": "Email, SMS and push delivery fan-out (local demo)."
+    }
+  ]
+}

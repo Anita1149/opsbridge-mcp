@@ -1,0 +1,22 @@
+{
+  "services": [
+    {
+      "id": "payments",
+      "base_url": "https://payments.ops.example",
+      "health_path": "/healthz",
+      "summary": "Card authorization and settlement API."
+    },
+    {
+      "id": "inventory",
+      "base_url": "https://inventory.ops.example",
+      "health_path": "/health",
+      "summary": "Stock levels and reservations for the storefront."
+    },
+    {
+      "id": "notifications",
+      "base_url": "https://notifications.ops.example",
+      "health_path": "/healthz",
+      "summary": "Email, SMS and push delivery fan-out."
+    }
+  ]
+}
