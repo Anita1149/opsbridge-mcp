@@ -1,4 +1,5 @@
 # OpsBridge MCP
+(Python 3.12+ | MCP SDK v2 | FastAPI | Pydantic v2 | 245 tests)
 
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) server that lets AI agents
 check service health, validate payloads against registered contracts, and read runbooks, over a
@@ -122,6 +123,23 @@ uv run ruff check && uv run ruff format --check
 The demo upstream (`examples/demo_upstream.py`, stdlib only) serves three fake services on
 loopback: `payments` on port 8081 is up, `inventory` on 8082 is degraded, and `notifications` on
 8083 returns 503 with a fake secret in the body, which OpsBridge never returns.
+
+#### Inspector Walkthrough
+
+![MCP Inspector connected to OpsBridge](docs/Servers_page.png)
+
+<details>
+<summary><strong>Click to view Tools &amp; Resources screenshots</strong></summary>
+
+| Health Checks (`check_service_health`) | Contract Validation (`validate_payload`) |
+| --- | --- |
+| ![Tools page](docs/Tools_page.png) | ![Validate payload](docs/Validate_payload_page.png) |
+
+| Runbook Catalog (`runbook://catalog`) | Service Runbook (`runbook://{service_id}`) |
+| --- | --- |
+| ![Resources runbook catalog](docs/Resources_runbook.png) | ![Service runbook](docs/Service_runbook.png) |
+
+</details>
 
 ```bash
 # terminal 1
